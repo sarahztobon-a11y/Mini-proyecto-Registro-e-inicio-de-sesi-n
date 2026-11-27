@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <div class="contenedor">
+    <h1>Bienvenido</h1>
+    <h2 id="bienvenida"></h2>
+    <p>Has iniciado sesión correctamente.</p>
+    <button id="cerrarSesion">Cerrar sesión</button>
+  </div>
+
+  <div>
+    <h2>Registro de recetas de repostería</h2>
+
+    <form id="formReposteria">
+      <label>Nombre del postre:
+        <input type="text" name="postre">
+      </label>
+      <br><br>
+
+      <label>Categoría:
+        <select name="categoria">
+          <option value="">Seleccione</option>
+          <option value="Pasteles">Pasteles</option>
+          <option value="Galletas">Galletas</option>
+          <option value="Cupcakes">Cupcakes</option>
+          <option value="Postres fríos">Postres fríos</option>
+        </select>
+      </label>
+      <br><br>
+
+      <label>Origen:
+        <input type="text" name="origen">
+      </label>
+      <br><br>
+
+      <label>Tiempo de preparación (min):
+        <input type="number" name="preparacion">
+      </label>
+      <br><br>
+
+      <label>Tiempo de cocción (min):
+        <input type="number" name="coccion">
+      </label>
+      <br><br>
+
+      <label>Temperatura (°C):
+        <input type="number" name="temperatura">
+      </label>
+      <br><br>
+
+      <label>Porciones:
+        <input type="number" name="porciones">
+      </label>
+      <br><br>
+
+      <label>Dificultad:
+        <select name="dificultad">
+          <option value="">Seleccione</option>
+          <option value="Fácil">Fácil</option>
+          <option value="Media">Media</option>
+          <option value="Alta">Alta</option>
+        </select>
+      </label>
+      <br><br>
+
+      <label>Sabor principal:
+        <input type="text" name="sabor">
+      </label>
+      <br><br>
+
+      <label>Método de cocción:
+        <select name="metodo">
+          <option value="">Seleccione</option>
+          <option value="Horno">Horno</option>
+          <option value="Estufa">Estufa</option>
+          <option value="Freidora de aire">Freidora de aire</option>
+          <option value="Sin horno">Sin horno</option>
+        </select>
+      </label>
+      <br><br>
+
+      <label>Costo aproximado:
+        <input type="number" name="costo">
+      </label>
+      <br><br>
+
+      <label>Calificación (1 a 10):
+        <input type="number" name="calificacion">
+      </label>
+      <br><br>
+
+      <label>Repostero:
+        <input type="text" name="repostero">
+      </label>
+      <br><br>
+
+      <label>Fecha:
+        <input type="date" name="fecha">
+      </label>
+      <br><br>
+
+      <label>Ingredientes y pasos:
+        <textarea name="instrucciones"></textarea>
+      </label>
+      <br><br>
+
+      <label>
+        <input type="checkbox" name="aptaVenta">
+        Apta para venta
+      </label>
+      <br><br>
+
+      <button type="submit">Registrar</button>
+      <button type="reset">Limpiar</button>
+    </form>
+
+    <hr>
+    <h2>Información registrada</h2>
+    <div id="resultado"></div>
+  </div>
+
+  <script src="js/inicio.js"></script>
+</body>
+</html>
